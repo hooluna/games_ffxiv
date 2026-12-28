@@ -11,3 +11,28 @@
 
 /* v0.3 — Illustration-led, single-column hero: do not duplicate image lettering */
 .hero{padding:28px 0 46px;overflow:visible;text-align:center}.hero:after{display:none}.hero-layout{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.hero-art{flex:none;width:min(100%,660px);max-width:660px;margin:0 auto}.hero-art img{width:100%;height:auto;display:block;object-fit:contain}.hero .hero-description{margin:0 auto;color:#627574;font-size:14px;line-height:1.9;max-width:650px}.hero .search{margin:24px auto 0;width:100%;max-width:660px;text-align:left}.dictionary{padding-top:12px}@media(max-width:680px){.hero{padding:18px 0 30px}.hero-art{width:100%;max-width:420px;margin:0 auto}.hero .hero-description{font-size:12px;line-height:1.85}.hero .search{margin-top:19px}.dictionary{padding-top:5px}}
+
+/* v0.4 — panoramic party art, restrained copy and editable English overlay */
+.hero{padding:26px 0 42px;overflow:visible;text-align:center}
+.hero:after{display:none}
+.party-visual{position:relative;width:100%;margin:0 auto;max-width:1016px}
+.party-visual picture,.party-visual img{display:block;width:100%}
+.party-visual img{height:auto;aspect-ratio:2164/727;object-fit:contain;border-radius:14px}
+.party-caption{position:absolute;left:50%;top:5px;transform:translateX(-50%);white-space:nowrap;background:rgba(251,252,250,.9);border:1px solid #dfebe3;border-radius:100px;padding:5px 17px;margin:0!important;color:var(--deep)!important;font:600 12px/1.5 Georgia,serif;letter-spacing:.025em;box-shadow:0 2px 8px #204c3310}
+.hero-intro{padding-top:17px}
+.hero-intro h1{margin:0;color:var(--deep);font-size:clamp(20px,2.35vw,27px);line-height:1.6;letter-spacing:0;font-weight:700}
+.hero-intro h1 span{font-size:clamp(12px,1.35vw,15px);font-weight:500;white-space:normal}
+.hero-intro p{max-width:850px;margin:8px auto 0;color:#647574;font-size:13px;line-height:1.9}
+.hero .search{max-width:660px;width:100%;margin:21px auto 0;text-align:left}
+.dictionary{padding-top:4px}
+@media(max-width:680px){
+.hero{padding:18px 0 29px}
+.party-visual{margin:0 -6px;width:calc(100% + 12px)}
+.party-visual img{border-radius:9px}
+.party-caption{position:static;transform:none;display:inline-block;margin:7px 0 0!important;font-size:11px;padding:2px 11px}
+.hero-intro{padding-top:8px}
+.hero-intro h1{font-size:20px;line-height:1.55}
+.hero-intro h1 span{display:block;font-size:12px}
+.hero-intro p{font-size:12px;line-height:1.8}
+.hero .search{margin-top:17px}
+}
