@@ -36,3 +36,10 @@
 .hero-intro p{font-size:12px;line-height:1.8}
 .hero .search{margin-top:17px}
 }
+
+/* v0.5 — protect banner from stale assets and mixed deployment revisions */
+.party-visual{max-width:1016px;overflow:hidden;min-height:0}
+.party-visual img{width:100%;height:auto;max-width:100%;max-height:400px;aspect-ratio:2164 / 727;object-fit:contain;object-position:center}
+.party-visual.image-unavailable{min-height:40px}
+.party-visual.image-unavailable .party-caption{position:static;display:inline-block;transform:none;margin:0 auto!important}
+@media(max-width:680px){.party-visual img{max-height:230px}.party-visual.image-unavailable{min-height:35px}}
