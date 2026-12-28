@@ -4,41 +4,239 @@
     "ja": "サスタシャ浸食洞",
     "en": "Sastasha",
     "zh": "天然要害沙斯塔夏溶洞",
-    "type": "新生エオルゼア"
+    "type": "新生エオルゼア",
+    "expansion": "arr"
   },
   {
     "category": "dungeons",
     "ja": "タムタラの墓所",
     "en": "The Tam-Tara Deepcroft",
     "zh": "地下靈殿塔姆·塔拉墓園",
-    "type": "新生エオルゼア"
+    "type": "新生エオルゼア",
+    "expansion": "arr"
   },
   {
     "category": "dungeons",
     "ja": "トトラクの千獄",
     "en": "The Thousand Maws of Toto-Rak",
     "zh": "監獄廢墟托托·拉克千獄",
-    "type": "新生エオルゼア"
+    "type": "新生エオルゼア",
+    "expansion": "arr"
   },
   {
     "category": "dungeons",
     "ja": "魔導城プラエトリウム",
     "en": "The Praetorium",
     "zh": "最終決戰天幕魔導城",
-    "type": "新生エオルゼア"
+    "type": "新生エオルゼア",
+    "expansion": "arr"
   },
   {
     "category": "dungeons",
     "ja": "イシュガルド教皇庁",
     "en": "The Vault",
     "zh": "聖教中樞伊修加爾德教皇廳",
-    "type": "蒼天のイシュガルド"
+    "type": "蒼天のイシュガルド",
+    "expansion": "hw"
   },
   {
     "category": "dungeons",
     "ja": "ドラゴンズエアリー",
     "en": "The Aery",
     "zh": "邪龍王座龍巢神殿",
-    "type": "蒼天のイシュガルド"
+    "type": "蒼天のイシュガルド",
+    "expansion": "hw"
+  },
+  {
+    "category": "dungeons",
+    "ja": "封鎖坑道 カッパーベル銅山",
+    "en": "Copperbell Mines",
+    "zh": "封鎖坑道銅鈴銅山",
+    "type": "新生",
+    "expansion": "arr"
+  },
+  {
+    "category": "dungeons",
+    "ja": "魔獣領域 ハラタリ修練所",
+    "en": "Halatali",
+    "zh": "魔獸領域日影地修練所",
+    "type": "新生",
+    "expansion": "arr"
+  },
+  {
+    "category": "dungeons",
+    "ja": "城塞攻略 ストーンヴィジル",
+    "en": "The Stone Vigil",
+    "zh": "對龍城塞石衛塔",
+    "type": "新生",
+    "expansion": "arr"
+  },
+  {
+    "category": "dungeons",
+    "ja": "氷結潜窟 スノークローク大氷壁",
+    "en": "Snowcloak",
+    "zh": "凜冽洞天披雪大冰壁",
+    "type": "新生",
+    "expansion": "arr"
+  },
+  {
+    "category": "dungeons",
+    "ja": "霊峰踏破 ソーム・アル",
+    "en": "Sohm Al",
+    "zh": "天山絕頂索姆阿爾靈峰",
+    "type": "蒼天",
+    "expansion": "hw"
+  },
+  {
+    "category": "dungeons",
+    "ja": "禁書回収 グブラ幻想図書館",
+    "en": "The Great Gubal Library",
+    "zh": "學識寶庫迦巴勒幻想圖書館",
+    "type": "蒼天",
+    "expansion": "hw"
+  },
+  {
+    "category": "dungeons",
+    "ja": "星海観測 逆さの塔",
+    "en": "The Antitower",
+    "zh": "星海空間顛倒塔",
+    "type": "蒼天",
+    "expansion": "hw"
+  },
+  {
+    "category": "dungeons",
+    "ja": "漂流海域 セイレーン海",
+    "en": "The Sirensong Sea",
+    "zh": "漂流海域賽蓮海",
+    "type": "紅蓮",
+    "expansion": "sb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "伝統試練 バルダム覇道",
+    "en": "Bardam's Mettle",
+    "zh": "試煉行路巴兒達木霸道",
+    "type": "紅蓮",
+    "expansion": "sb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "解放決戦 ドマ城",
+    "en": "Doma Castle",
+    "zh": "解放決戰多瑪王城",
+    "type": "紅蓮",
+    "expansion": "sb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "紅蓮決戦 アラミゴ",
+    "en": "Ala Mhigo",
+    "zh": "紅蓮決戰阿拉米格",
+    "type": "紅蓮",
+    "expansion": "sb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "殺戮郷村 ホルミンスター",
+    "en": "Holminster Switch",
+    "zh": "殺戮鄉村水灘村",
+    "type": "漆黒",
+    "expansion": "shb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "水妖幻園 ドォーヌ・メグ",
+    "en": "Dohn Mheg",
+    "zh": "水妖幻園多恩美格禁園",
+    "type": "漆黒",
+    "expansion": "shb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "古跡探索 キタンナ神影洞",
+    "en": "The Qitana Ravel",
+    "zh": "文明古跡奇坦那神影洞",
+    "type": "漆黒",
+    "expansion": "shb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "終末幻想 アーモロート",
+    "en": "Amaurot",
+    "zh": "終末幻想亞馬烏羅提",
+    "type": "漆黒",
+    "expansion": "shb"
+  },
+  {
+    "category": "dungeons",
+    "ja": "異形楼閣 ゾットの塔",
+    "en": "The Tower of Zot",
+    "zh": "異形樓閣佐特塔",
+    "type": "暁月",
+    "expansion": "ew"
+  },
+  {
+    "category": "dungeons",
+    "ja": "魔導神門 バブイルの塔",
+    "en": "The Tower of Babil",
+    "zh": "魔導神門巴別塔",
+    "type": "暁月",
+    "expansion": "ew"
+  },
+  {
+    "category": "dungeons",
+    "ja": "終末樹海 ヴァナスパティ",
+    "en": "Vanaspati",
+    "zh": "末日樹海萬相森國",
+    "type": "暁月",
+    "expansion": "ew"
+  },
+  {
+    "category": "dungeons",
+    "ja": "星海潜航 アイティオン星晶鏡",
+    "en": "The Aitiascope",
+    "zh": "星海深幽尋因星晶鏡",
+    "type": "暁月",
+    "expansion": "ew"
+  },
+  {
+    "category": "dungeons",
+    "ja": "濁流遡上 イフイカ・トゥム",
+    "en": "Ihuykatumu",
+    "zh": "叢林激流生息河岸",
+    "type": "黄金",
+    "expansion": "dt"
+  },
+  {
+    "category": "dungeons",
+    "ja": "山嶺登頂 ウォーコー・ゾーモー",
+    "en": "Worqor Zormor",
+    "zh": "通天絕壁沃克佐莫山",
+    "type": "黄金",
+    "expansion": "dt"
+  },
+  {
+    "category": "dungeons",
+    "ja": "遺産踏査 天深きセノーテ",
+    "en": "The Skydeep Cenote",
+    "zh": "神聖禁地深空天坑",
+    "type": "黄金",
+    "expansion": "dt"
+  },
+  {
+    "category": "dungeons",
+    "ja": "外征前哨 ヴァンガード",
+    "en": "The Vanguard",
+    "zh": "前哨基地先鋒營",
+    "type": "黄金",
+    "expansion": "dt"
+  },
+  {
+    "category": "dungeons",
+    "ja": "魂魄工廠 オリジェニクス",
+    "en": "Origenics",
+    "zh": "魂魄工廠創生設施",
+    "type": "黄金",
+    "expansion": "dt"
   }
 ]
