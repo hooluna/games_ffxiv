@@ -1,0 +1,44 @@
+[
+  {
+    "category": "dungeons",
+    "ja": "サスタシャ浸食洞",
+    "en": "Sastasha",
+    "zh": "天然要害沙斯塔夏溶洞",
+    "type": "新生エオルゼア"
+  },
+  {
+    "category": "dungeons",
+    "ja": "タムタラの墓所",
+    "en": "The Tam-Tara Deepcroft",
+    "zh": "地下靈殿塔姆·塔拉墓園",
+    "type": "新生エオルゼア"
+  },
+  {
+    "category": "dungeons",
+    "ja": "トトラクの千獄",
+    "en": "The Thousand Maws of Toto-Rak",
+    "zh": "監獄廢墟托托·拉克千獄",
+    "type": "新生エオルゼア"
+  },
+  {
+    "category": "dungeons",
+    "ja": "魔導城プラエトリウム",
+    "en": "The Praetorium",
+    "zh": "最終決戰天幕魔導城",
+    "type": "新生エオルゼア"
+  },
+  {
+    "category": "dungeons",
+    "ja": "イシュガルド教皇庁",
+    "en": "The Vault",
+    "zh": "聖教中樞伊修加爾德教皇廳",
+    "type": "蒼天のイシュガルド"
+  },
+  {
+    "category": "dungeons",
+    "ja": "ドラゴンズエアリー",
+    "en": "The Aery",
+    "zh": "邪龍王座龍巢神殿",
+    "type": "蒼天のイシュガルド"
+  }
+]
