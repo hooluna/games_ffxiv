@@ -1,8 +1,8 @@
 'use strict';
-const categories=[['all','すべて'],['jobs','ジョブ'],['dungeons','ダンジョン'],['raids','レイド'],['mechanics','ギミック'],['chat','チャット']];
+const categories=[['all','All / すべて'],['jobs','Jobs / ジョブ'],['dungeons','Dungeons / ダンジョン'],['raids','Raids / レイド'],['mechanics','Mechanics / ギミック'],['chat','Chat / チャット']];
 const files=['jobs','dungeons','raids','mechanics','chat'];
 let allEntries=[],selected='all',query='';
-const expansions=[['all','すべて'],['arr','新生'],['hw','蒼天'],['sb','紅蓮'],['shb','漆黒'],['ew','暁月'],['dt','黄金']];
+const expansions=[['all','All / すべて'],['arr','ARR / 新生'],['hw','Heavensward / 蒼天'],['sb','Stormblood / 紅蓮'],['shb','Shadowbringers / 漆黒'],['ew','Endwalker / 暁月'],['dt','Dawntrail / 黄金']];
 let selectedExpansion='all';
 function renderExpansions(){const wrap=document.getElementById('expansions');if(!wrap)return;wrap.hidden=selected!=='dungeons';wrap.innerHTML=expansions.map(([key,label])=>`<button type="button" class="expansion-tab" data-expansion="${key}" aria-pressed="${selectedExpansion===key}">${label}</button>`).join('');}
 document.getElementById('expansions')?.addEventListener('click',event=>{const button=event.target.closest('button[data-expansion]');if(!button)return;selectedExpansion=button.dataset.expansion;render();});
