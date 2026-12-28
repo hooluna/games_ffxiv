@@ -1,0 +1,98 @@
+[
+  {
+    "category": "raids",
+    "ja": "大迷宮バハムート",
+    "en": "The Binding Coil of Bahamut",
+    "zh": "巴哈姆特大迷宮",
+    "type": "8人レイド",
+    "abbr": "Coils"
+  },
+  {
+    "category": "raids",
+    "ja": "機工城アレキサンダー",
+    "en": "Alexander",
+    "zh": "機工城亞歷山大",
+    "type": "8人レイド",
+    "abbr": "Alex"
+  },
+  {
+    "category": "raids",
+    "ja": "次元の狭間オメガ",
+    "en": "Omega",
+    "zh": "次元狹縫歐米茄",
+    "type": "8人レイド",
+    "abbr": "Omega"
+  },
+  {
+    "category": "raids",
+    "ja": "希望の園エデン",
+    "en": "Eden",
+    "zh": "希望之園伊甸",
+    "type": "8人レイド",
+    "abbr": "Eden"
+  },
+  {
+    "category": "raids",
+    "ja": "万魔殿パンデモニウム",
+    "en": "Pandæmonium",
+    "zh": "萬魔殿",
+    "type": "8人レイド",
+    "abbr": "Panda"
+  },
+  {
+    "category": "raids",
+    "ja": "至天の座アルカディア",
+    "en": "The Arcadion",
+    "zh": "阿卡狄亞",
+    "type": "8人レイド",
+    "abbr": "Arcadion"
+  },
+  {
+    "category": "raids",
+    "ja": "絶バハムート討滅戦",
+    "en": "The Unending Coil of Bahamut",
+    "zh": "絕境巴哈姆特",
+    "type": "絶レイド",
+    "abbr": "UCoB"
+  },
+  {
+    "category": "raids",
+    "ja": "絶アルテマウェポン破壊作戦",
+    "en": "The Weapon's Refrain (Ultimate)",
+    "zh": "絕境究極神兵",
+    "type": "絶レイド",
+    "abbr": "UWU"
+  },
+  {
+    "category": "raids",
+    "ja": "絶アレキサンダー討滅戦",
+    "en": "The Epic of Alexander (Ultimate)",
+    "zh": "絕境亞歷山大",
+    "type": "絶レイド",
+    "abbr": "TEA"
+  },
+  {
+    "category": "raids",
+    "ja": "絶竜詩戦争",
+    "en": "Dragonsong's Reprise (Ultimate)",
+    "zh": "絕境龍詩戰爭",
+    "type": "絶レイド",
+    "abbr": "DSR"
+  },
+  {
+    "category": "raids",
+    "ja": "絶オメガ検証戦",
+    "en": "The Omega Protocol (Ultimate)",
+    "zh": "絕境歐米茄",
+    "type": "絶レイド",
+    "abbr": "TOP"
+  },
+  {
+    "category": "raids",
+    "ja": "絶もうひとつの未来",
+    "en": "Futures Rewritten (Ultimate)",
+    "zh": "絕境另一個未來",
+    "type": "絶レイド",
+    "abbr": "FRU"
+  }
+]
