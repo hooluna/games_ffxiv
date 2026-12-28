@@ -1,0 +1,74 @@
+[
+  {
+    "category": "mechanics",
+    "ja": "散開",
+    "en": "Spread",
+    "zh": "散開"
+  },
+  {
+    "category": "mechanics",
+    "ja": "頭割り",
+    "en": "Stack",
+    "zh": "分攤傷害"
+  },
+  {
+    "category": "mechanics",
+    "ja": "集合",
+    "en": "Group up",
+    "zh": "集合"
+  },
+  {
+    "category": "mechanics",
+    "ja": "安置",
+    "en": "Safe spot",
+    "zh": "安全位"
+  },
+  {
+    "category": "mechanics",
+    "ja": "範囲攻撃",
+    "en": "AoE",
+    "zh": "範圍攻擊"
+  },
+  {
+    "category": "mechanics",
+    "ja": "タンク強攻撃",
+    "en": "Tankbuster",
+    "zh": "死刑"
+  },
+  {
+    "category": "mechanics",
+    "ja": "全体攻撃",
+    "en": "Raidwide",
+    "zh": "全屏攻擊"
+  },
+  {
+    "category": "mechanics",
+    "ja": "軽減",
+    "en": "Mitigation",
+    "zh": "減傷"
+  },
+  {
+    "category": "mechanics",
+    "ja": "バリア",
+    "en": "Shield",
+    "zh": "護盾"
+  },
+  {
+    "category": "mechanics",
+    "ja": "蘇生",
+    "en": "Raise / Rez",
+    "zh": "復活"
+  },
+  {
+    "category": "mechanics",
+    "ja": "ワイプ",
+    "en": "Wipe",
+    "zh": "滅團"
+  },
+  {
+    "category": "mechanics",
+    "ja": "マーカー",
+    "en": "Marker",
+    "zh": "標記"
+  }
+]
