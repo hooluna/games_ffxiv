@@ -205,7 +205,9 @@
     "en": "Ihuykatumu",
     "zh": "叢林激流生息河岸",
     "type": "黄金",
-    "expansion": "dt"
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 91
   },
   {
     "category": "dungeons",
@@ -213,7 +215,9 @@
     "en": "Worqor Zormor",
     "zh": "通天絕壁沃克佐莫山",
     "type": "黄金",
-    "expansion": "dt"
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 93
   },
   {
     "category": "dungeons",
@@ -221,15 +225,19 @@
     "en": "The Skydeep Cenote",
     "zh": "神聖禁地深空天坑",
     "type": "黄金",
-    "expansion": "dt"
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 95
   },
   {
     "category": "dungeons",
     "ja": "外征前哨 ヴァンガード",
-    "en": "The Vanguard",
+    "en": "Vanguard",
     "zh": "前哨基地先鋒營",
     "type": "黄金",
-    "expansion": "dt"
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 97
   },
   {
     "category": "dungeons",
@@ -237,6 +245,90 @@
     "en": "Origenics",
     "zh": "魂魄工廠創生設施",
     "type": "黄金",
-    "expansion": "dt"
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 99
+  },
+  {
+    "category": "dungeons",
+    "ja": "記憶幻想 アレクサンドリア",
+    "en": "Alexandria",
+    "zh": "記憶幻想亞歷山德里亞",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 100
+  },
+  {
+    "category": "dungeons",
+    "ja": "荒野秘境 サボテンダーバレー",
+    "en": "Tender Valley",
+    "zh": "荒野秘境仙人掌谷",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 100
+  },
+  {
+    "category": "dungeons",
+    "ja": "悪夢遊園 ストレイバロー",
+    "en": "The Strayborough Deadwalk",
+    "zh": "惡夢樂園迷途鬼區",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.0",
+    "level": 100
+  },
+  {
+    "category": "dungeons",
+    "ja": "廃地討究 ユウェヤーワータ",
+    "en": "Yuweyawata Field Station",
+    "zh": "廢棄據點玉韋亞瓦塔實驗站",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.1",
+    "level": 100
+  },
+  {
+    "category": "dungeons",
+    "ja": "王城旧跡 アンダーキープ",
+    "en": "The Underkeep",
+    "zh": "王城遺跡永護塔底",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.2",
+    "level": 100
+  },
+  {
+    "category": "dungeons",
+    "ja": "永久幽界 メインターミナル",
+    "en": "The Meso Terminal",
+    "zh": "永久幽界中央終端",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.3",
+    "level": 100
+  },
+  {
+    "category": "dungeons",
+    "ja": "遺忘行路 ミストウェイク",
+    "en": "Mistwake",
+    "zh": "",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.4",
+    "level": 100,
+    "zhStatus": "unverified"
+  },
+  {
+    "category": "dungeons",
+    "ja": "妖異侵攻 クルティウス魔導工廠",
+    "en": "The Clyteum",
+    "zh": "",
+    "type": "黄金",
+    "expansion": "dt",
+    "patch": "7.5",
+    "level": 100,
+    "zhStatus": "unverified"
   }
 ]
